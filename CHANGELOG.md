@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.0](https://github.com/jwogrady/hugo-spectrum/compare/v0.7.0...v0.8.0) (2026-12-26)
+
+
+### Features
+
+* add the Lab Notes outliner, Docs previews and per-section feeds ([#23](https://github.com/jwogrady/hugo-spectrum/issues/23)) ([16b91fe](https://github.com/jwogrady/hugo-spectrum/commit/16b91fe5a77cdc7c05f5d1792dca3322c0df1c2b))
+* scale index row spacing to the interval between filings ([#22](https://github.com/jwogrady/hugo-spectrum/issues/22)) ([1301832](https://github.com/jwogrady/hugo-spectrum/commit/1301832a88e5d0645552e93b1f8e68351963226c))
+
 ## [0.7.0](https://github.com/jwogrady/hugo-spectrum/compare/v0.6.0...v0.7.0) (2026-09-22)
 
 
